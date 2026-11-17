@@ -25,8 +25,8 @@ Write-ups with charts at [dylanlewis.au/projects](https://dylanlewis.au/projects
 <!-- LATEST:START -->
 - [Metro Effect](https://dylanlewis.au/projects/metro-effect) - Did the Sydney Metro City & Southwest change how people travel? Difference-in-differences, an event study, synthetic control and placebo dates on Opal tap data.
 - [Agent Cursor](https://dylanlewis.au/projects/agent-cursor) - A VS Code extension that shows where your coding agents are working, live: a marker on the line each one is on, edits that glow as they land, and a sidebar where every agent has its own look.
+- [Aussie Economy Monitor](https://dylanlewis.au/projects/economy-monitor) - ABS and RBA data checked against source contracts, modelled with dbt in DuckDB and refreshed every morning. Are wages keeping up with prices?
 - [Who Judges the Judge](https://dylanlewis.au/projects/judge-reliability) - How far can you trust a model to mark other models? 120 hand-labelled pairs, three Claude judges, three prompt formats and 4,200 judge calls, measuring agreement plus position, length and self-preference bias.
-- [Tiny Agent](https://dylanlewis.au/projects/tiny-agent) - A coding agent in about 300 lines of TypeScript with nothing hidden, then an ablation: a switch on every part of the harness, 40 tasks with hidden tests, and what each part turns out to be worth.
 <!-- LATEST:END -->
 
 ## What I use
